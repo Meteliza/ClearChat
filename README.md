@@ -5,33 +5,33 @@
 
 # ClearChat
 
-<a href="README.en.md">English</a>
+[Simplified Chinese](docs/README.zh-CN.md)
 
-ClearChat 是一款本地优先的 Chrome 和 Edge 扩展。把散落在多个 AI 网页里的对话收进项目，整理为带引用的 Markdown 文档和离线交互网页，并随时回到对话原话核对。
+ClearChat is a local-first Chrome and Edge extension for collecting AI conversations across platforms. Organize chats into cited Markdown documents and offline interactive pages, then jump to the original messages to check a quote.
 
-- **导入对话** · 使用网页侧栏保存当前对话，或导入受支持的历史导出文件。
-- **整理项目** · 将不同平台的对话、附件和项目文档集中管理，在工作台内检索和阅读。
-- **交接给本机 Agent** · 将素材同步到本地文件夹，用 Codex 或 Claude Code 生成文档和互动网页。
+- **Import chats** · Save the current conversation from the sidebar or import a supported history export.
+- **Organize projects** · Keep chats, attachments, and project documents together in a searchable workspace.
+- **Work with a local agent** · Sync materials to a local folder and use Codex or Claude Code to produce documents and interactive pages.
 
-![ClearChat 工作台](docs/images/workbench-preview.png)
+![ClearChat workbench](docs/images/workbench-preview.png)
 
-## 安装到 Chrome 或 Edge
+## Install on Chrome or Edge
 
-通过 [Releases](https://github.com/Meteliza/ClearChat/releases) 获取扩展包，或按下文从源码构建。
+Get the extension ZIP from [Releases](https://github.com/Meteliza/ClearChat/releases) or build it from source.
 
-1. 解压 ZIP，找到含 `manifest.json` 的目录。从源码构建时使用 `dist/`。
-2. 打开 `chrome://extensions` 或 `edge://extensions`，开启「开发者模式」。
-3. 点击「加载已解压的扩展程序」，选择该目录。打开受支持的 AI 网页后，点击 ClearChat 图标打开侧栏。
+1. Extract the ZIP and find the folder containing `manifest.json`. For a source build, use `dist/`.
+2. Open `chrome://extensions` or `edge://extensions` and enable Developer mode.
+3. Select **Load unpacked** and choose that folder. Open a supported AI site and select the ClearChat icon to open the sidebar.
 
-## 从源码构建
+## Build from source
 
-需要 Node.js 22 或更高版本。
+Use Node.js 22 or later.
 
 ```sh
 npm ci
 npm run build
 ```
 
-运行 `npm run check` 可完成 lint、类型检查、测试和构建。运行 `npm run dev:demo` 可在浏览器中体验示例工作台。运行 `npm run build:demo` 可生成静态示例站点到 `dist-demo/`。
+Run `npm run check` for lint, type checks, tests, and the extension build. Run `npm run dev:demo` for the sample workbench in a browser. Run `npm run build:demo` to build the static demo into `dist-demo/`.
 
-[开始使用](docs/GETTING_STARTED.md) · [隐私与权限](docs/PRIVACY.md) · [贡献指南](CONTRIBUTING.md) · [MIT 许可证](LICENSE)
+[Getting started](docs/en/GETTING_STARTED.md) · [Privacy and permissions](docs/en/PRIVACY.md) · [Contributing](docs/en/CONTRIBUTING.md) · [MIT license](LICENSE)

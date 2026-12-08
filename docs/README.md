@@ -1,6 +1,6 @@
 # ClearChat 文档目录
 
-**简体中文** · [English](en/README.md)
+**简体中文** · [English](en/README.md) · [项目简介](README.zh-CN.md)
 
 以下是当前维护文档，入口、限制和费用行为以这些说明为准。
 

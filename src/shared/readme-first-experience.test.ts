@@ -1,13 +1,13 @@
 import {expect,it} from "vitest";
-import zh from "../../README.md?raw";
-import en from "../../README.en.md?raw";
+import zh from "../../docs/README.zh-CN.md?raw";
+import en from "../../README.md?raw";
 import zhPrinciples from "../../PRODUCT_PRINCIPLES.md?raw";
 import enPrinciples from "../../docs/en/PRODUCT_PRINCIPLES.md?raw";
 
 it("introduces local-first docs, interactive pages, and original quote traceability",()=>{
  const zhIntro = zh.split("## 安装到")[0], enIntro = en.split("## Install on")[0];
- expect(enIntro).toContain('href="README.md">简体中文</a>');
- expect(zhIntro).toContain('href="README.en.md">English</a>');
+ expect(enIntro).toContain("[Simplified Chinese](docs/README.zh-CN.md)");
+ expect(zhIntro).toContain("[English](../README.md)");
  expect(zhIntro).toMatch(/本地优先/u);
  expect(enIntro).toMatch(/local-first/iu);
  expect(zhIntro).toMatch(/原话/u);
